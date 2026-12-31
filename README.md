@@ -4,7 +4,7 @@
 
 ![Actual desktop preview](docs/desktop.png)
 
-> **Release status:** verified local source archive, ready for a static Vercel release after repository creation is available. No live URL or public GitHub repository has been provisioned yet. No paid services, accounts or credentials are needed.
+> **Live demo:** [FieldFriction Lab](https://fieldfriction-lab.vercel.app/) · public static PWA demo with synthetic data. No paid services, accounts or credentials are needed.
 
 ### The problem
 
@@ -122,11 +122,11 @@ The script launches its own local HTTP server on port 18877, tests the app entry
 
 - 16 model/validation tests: deterministic data, strict schema, privacy counts, invalid dates/values, duplicate key, proper partition, leakage test, label reversal, true learned model and baseline, weighted metric math and extrapolation.
 - 35 Chromium checks: first-run onboarding, actual fit and held-out plot, candidate change/reset, policy guard, valid/invalid CSV import, stale-model invalidation, JSON and template downloads, offline reload and inference, 390 px no-overflow, mobile guide/install fallback, no page errors or off-origin requests.
-- Static build verified. Actual screenshots, architecture and test script supplied. No real cohort data or public deployment validation performed.
+- Static build verified. Actual screenshots, architecture and test script supplied. No real cohort data validated.
 
 ## Release
 
-Static Vercel configuration is included (`npm run build`, `dist` output). It sets content-type, referrer, capability and CSP headers. Review and verify signed-out live behavior after creating the public repository and deploying normally. Do not use a paid plan simply to publish. No live link yet.
+Static Vercel configuration is included (`npm run build`, `dist` output). It sets content-type, referrer, capability and CSP headers. The public demo is linked above. Run the local tests for repeatable verification; do not treat its synthetic metrics as real-world performance.
 
 ## File map
 
