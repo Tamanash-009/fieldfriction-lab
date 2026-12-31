@@ -1,0 +1,1 @@
+{"name":"fieldfriction-lab","version":"1.0.0","private":true,"type":"module","scripts":{"start":"python3 -m http.server 8097 --directory public","test":"node --test tests/model.test.js","build":"node build.mjs"}}
